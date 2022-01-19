@@ -11,7 +11,11 @@
 ## Bibliografía ##
 Bibliografía
 Fedora. (s/f). Ecured.cu.https://www.ecured.cu/Fedora
+
 Martí, S. P. (2021, octubre 27). Lista completa de todas las versiones Mac OS X y macOS. Macworld España. https://www.macworld.es/articulos/software-mac/nombres-versiones-mac-os-x-macos-3685567/
+
 Microsoft Windows y su evolución a través de los años. (2015, junio 25). Imagen Radio 90.5. https://www.imagenradio.com.mx/microsoft-windows-evolucion
+
 Wikipedia contributors. (s/f). Ubuntu. Wikipedia, The Free Encyclopedia. https://es.wikipedia.org/w/index.php?title=Ubuntu&oldid=140893371
+
 Zacchiroli, S. (2011). Debian.https://www.ecured.cu/Debian
